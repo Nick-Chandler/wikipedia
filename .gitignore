@@ -1,0 +1,17 @@
+# Wikipedia dumps and generated output
+/data/
+
+# Go
+*.exe
+*.test
+*.out
+
+# Python
+__pycache__/
+.venv/
+
+# Secrets
+.env
+
+# Local Claude Code settings
+.claude/settings.local.json
